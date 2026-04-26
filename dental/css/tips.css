@@ -1,0 +1,38 @@
+/* Tips Page Styles */
+.tips-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.tip-card {
+    background: var(--white);
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+}
+
+.tip-card:hover {
+    box-shadow: var(--shadow-md);
+    transform: translateY(-5px);
+}
+
+.tip-img {
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.tip-content {
+    padding: 20px;
+}
+
+.tip-content h3 {
+    margin-bottom: 10px;
+    color: var(--primary-color);
+}
+
+.tip-content p {
+    color: var(--text-secondary);
+}
